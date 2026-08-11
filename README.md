@@ -1,51 +1,59 @@
 # 👋 Hi, I'm Durgesh Kr. Tiwari
 
-### Software Engineer • Java • Spring Boot • Backend • Full Stack • AI
+### Software Engineer | Java | Spring Boot | Backend | Full Stack | AI
 
-> **Engineer by Profession and Programmer by Passion.**
+> Engineer by Profession and Programmer by Passion.
 
-I build **scalable backend systems, full-stack applications, microservices, developer tools, and AI-powered applications**.
+I build scalable backend systems, full-stack applications, microservices, developer tools, and AI-powered applications.
 
-I enjoy turning real-world problems into production-ready software and sharing what I learn through tutorials, open-source projects, and developer education.
-
-🌐 **Website:** [Learn Code With Durgesh](https://www.learncodewithdurgesh.com)
+I enjoy solving real-world problems through software and sharing my knowledge with the developer community.
 
 ---
 
-## 🚀 What I Do
+## 🚀 About Me
 
-* 🔥 Build backend applications with **Java & Spring Boot**
-* 🧩 Design **REST APIs and Microservices**
-* 🤖 Explore **Generative AI, Spring AI, RAG & LLM applications**
-* ⚛️ Build modern frontends using **React, Next.js & Angular**
-* 🗄️ Work with relational and NoSQL databases
-* 🐳 Containerize applications using **Docker**
-* ⚙️ Build CI/CD pipelines with **GitHub Actions**
-* ☁️ Deploy and manage applications on cloud infrastructure
-* 📚 Create programming tutorials and developer-focused learning content
+* 💻 Software Engineer focused on backend and full-stack development
+* ☕ Strong focus on Java and Spring Boot
+* 🧩 Experienced with REST APIs and Microservices
+* ⚛️ Building modern applications with React and Next.js
+* 🤖 Exploring Generative AI, LLMs, RAG and AI Agents
+* 🐳 Working with Docker and CI/CD
+* ☁️ Exploring cloud and distributed systems
+* 📚 Developer, trainer and technical content creator
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
+## Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
 
-### ☕ Backend Development
+---
+
+## Backend Development
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
+
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)
+
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
+
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
 
-**Core Areas**
+### Core Backend Skills
 
 * REST API Development
 * Spring Boot
@@ -55,57 +63,59 @@ I enjoy turning real-world problems into production-ready software and sharing w
 * API Gateway
 * Service Discovery
 * Event-Driven Architecture
-* Hibernate / JPA
+* JPA / Hibernate
 * Node.js & Express
 * Python Backend Development
 
 ---
 
-### ⚛️ Frontend Development
+## Frontend Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
 
-I build responsive and modern web applications using:
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
 
 * React
 * Next.js
 * Angular
 * TypeScript
 * Tailwind CSS
-* REST API integrations
-* Authentication & authorization
-* Modern component-based UI architecture
+* Responsive Web Applications
+* REST API Integration
 
 ---
 
-### 🤖 AI & Generative AI
+## 🤖 AI & Generative AI
 
-I'm actively working with modern AI application development, including:
+Currently exploring modern AI application development:
 
+* Generative AI
+* Large Language Models
 * Spring AI
-* Large Language Models (LLMs)
 * Prompt Engineering
 * Embeddings
 * Vector Databases
 * Retrieval-Augmented Generation (RAG)
-* AI Agents & Tool Calling
+* AI Agents
+* Tool Calling
 * Streaming AI Responses
-* Chat Applications
-* AI-powered developer tools
+* AI-powered Applications
 
 ---
 
-### 🗄️ Databases
+## 🗄️ Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)
 
-**Experience with:**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
+
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)
 
 * MySQL
 * PostgreSQL
@@ -118,70 +128,79 @@ I'm actively working with modern AI application development, including:
 
 ---
 
-### ☁️ DevOps & Cloud
+## ☁️ DevOps & Cloud
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 
-* Docker
-* Git & GitHub
+* Git
+* GitHub
 * GitHub Actions
+* Docker
 * CI/CD
 * Nginx
 * Linux
 * Cloud Deployment
-* Containerized Applications
 
 ---
 
 # ⭐ Featured Projects
 
-Here are some of the projects and repositories I've worked on.
+## 1. Learn Code With Durgesh
 
-## 🧩 Learn Code With Durgesh
+A developer-focused learning platform containing programming tutorials, courses and technical content.
 
-A modern learning platform and developer-focused website built to provide programming tutorials, courses, and technical content.
-
-**Technology:** Next.js, TypeScript, React, Backend APIs
+**Technology:** Next.js, TypeScript, React and Backend APIs
 
 🔗 [View Repository](https://github.com/DurgeshCoder/lcwd-new-app)
 
 ---
 
-## 🏢 Substring Technologies Platform
+## 2. Substring Backend
 
-A full-stack project related to the Substring Technologies ecosystem.
+Backend project for the Substring Technologies ecosystem.
 
-**Technology:** JavaScript / TypeScript, Web APIs, Modern Web Stack
+**Technology:** Backend APIs and Database
 
-🔗 [Backend Repository](https://github.com/DurgeshCoder/substring_back)
-
-🔗 [Frontend Repository](https://github.com/DurgeshCoder/substring_front)
+🔗 [View Repository](https://github.com/DurgeshCoder/substring_back)
 
 ---
 
-## 🏗️ Spring Boot Microservices
+## 3. Substring Frontend
 
-A practical microservices learning project demonstrating concepts used in distributed Spring Boot applications.
+Frontend application for the Substring Technologies ecosystem.
 
-Topics explored include:
+**Technology:** JavaScript / TypeScript and Modern Web Technologies
+
+🔗 [View Repository](https://github.com/DurgeshCoder/substring_front)
+
+---
+
+## 4. Spring Boot Microservices
+
+A practical microservices project for learning and implementing distributed Spring Boot architecture.
+
+Topics include:
 
 * Microservices
-* Configuration Management
+* Configuration Server
 * Service Discovery
 * API Gateway
 * REST APIs
-* Distributed application architecture
+* Distributed Systems
 
-🔗 [Microservices Configuration Repository](https://github.com/DurgeshCoder/microservice-tutorial-config)
+🔗 [View Repository](https://github.com/DurgeshCoder/microservice-tutorial-config)
 
 ---
 
-## 🚆 Railway / Train Application
+## 5. Railway Application
 
-A Java-based railway application exploring backend application development and domain-driven business logic.
+A Java-based railway application demonstrating backend development and domain-driven application design.
 
 **Technology:** Java
 
@@ -189,9 +208,9 @@ A Java-based railway application exploring backend application development and d
 
 ---
 
-## 👨‍🎓 Student Management System
+## 6. Student Management System
 
-A Spring Boot-based student management application demonstrating CRUD operations and server-side web development.
+A Spring Boot application demonstrating CRUD operations and server-side web development.
 
 **Technology:** Java, Spring Boot, Thymeleaf
 
@@ -199,9 +218,9 @@ A Spring Boot-based student management application demonstrating CRUD operations
 
 ---
 
-## 💬 Angular Chat Application
+## 7. Angular Chat Application
 
-A real-time-style chat application demonstrating frontend application development with Angular and TypeScript.
+A chat application built while exploring Angular and TypeScript.
 
 **Technology:** Angular, TypeScript
 
@@ -209,45 +228,39 @@ A real-time-style chat application demonstrating frontend application developmen
 
 ---
 
-## 🛒 E-Commerce Backend
+## 8. E-Commerce Backend
 
-Backend APIs developed for an e-commerce application.
+Backend application for an e-commerce system.
 
-**Technology:** Backend APIs, Database, REST
+**Technology:** Backend APIs and Database
 
 🔗 [View Repository](https://github.com/DurgeshCoder/Ecommerce-backend-impressico)
 
 ---
 
-## 💻 CodersArea
+# 📚 What I Share
 
-A developer-focused web project built using JavaScript.
+I regularly work on and teach topics related to:
 
-🔗 [View Repository](https://github.com/DurgeshCoder/codersarea)
-
----
-
-# 📚 Learning & Teaching
-
-I believe the best way to master technology is to **build, teach, and share**.
-
-My GitHub repositories include projects created while exploring:
-
-* Java & Spring Boot
+* Java
+* Spring Boot
 * Spring Security
 * REST APIs
 * Microservices
+* System Design
 * React
 * Next.js
 * Angular
-* Node.js
 * Python
-* AI & Generative AI
+* FastAPI
+* Node.js
 * Databases
-* Docker & DevOps
-* Software Architecture
-
-Many repositories are also connected to practical tutorials and educational content.
+* Docker
+* DevOps
+* Generative AI
+* Spring AI
+* RAG
+* AI Agents
 
 ---
 
@@ -255,46 +268,42 @@ Many repositories are also connected to practical tutorials and educational cont
 
 ```text
 Backend Engineering
-       ↓
+        ↓
 Spring Boot & Microservices
-       ↓
+        ↓
 Distributed Systems
-       ↓
+        ↓
 AI / LLM Applications
-       ↓
+        ↓
 RAG & AI Agents
-       ↓
+        ↓
 Cloud & DevOps
 ```
 
-I'm currently focused on building **production-ready backend systems and AI-powered applications** while exploring modern software architecture.
+I'm currently focused on building production-ready backend systems and AI-powered applications.
 
 ---
 
-# 📈 GitHub Activity
+# 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DurgeshCoder\&show_icons=true\&theme=transparent\&hide_border=true)
+![Durgesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DurgeshCoder\&show_icons=true\&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DurgeshCoder\&layout=compact\&theme=transparent\&hide_border=true)
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in connecting with developers, learners, educators, and people building interesting products.
-
-🌐 **Website:** [Learn Code With Durgesh](https://www.learncodewithdurgesh.com)
-
-🐙 **GitHub:** [@DurgeshCoder](https://github.com/DurgeshCoder)
-
-🐦 **X:** [@durgesh_k_t](https://twitter.com/durgesh_k_t)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DurgeshCoder\&layout=compact\&hide_border=true)
 
 ---
 
-## 💙 Keep Building. Keep Learning. Keep Sharing.
+# 🤝 Connect With Me
+
+🌐 Website: [Learn Code With Durgesh](https://www.learncodewithdurgesh.com)
+
+🐙 GitHub: [@DurgeshCoder](https://github.com/DurgeshCoder)
+
+---
+
+# 💙 Keep Building. Keep Learning. Keep Sharing.
 
 ```text
 Code → Build → Learn → Teach → Repeat 🚀
 ```
 
-⭐ If you find my repositories useful, consider giving them a star!
+⭐ If you find my repositories useful, consider giving them a star.
